@@ -12,10 +12,10 @@ export class CustomerService {
   getAllCustomers(): ICustomer[] {
     return this.customers;
   }
-  addCustomer(CreateCustomerDto: CreateCustomerDto): ICustomer {
+  addCustomer(createCustomerDto: CreateCustomerDto): ICustomer {
     const newCustomer: ICustomer = {
       id: Date.now(),
-      ...CreateCustomerDto,
+      ...createCustomerDto,
     };
     this.customers.push(newCustomer);
     return newCustomer;
